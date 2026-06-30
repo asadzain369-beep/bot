@@ -1,0 +1,15 @@
+{
+  "host": "",
+  "port": 25565,
+  "username": "MinecraftBot",
+  "version": "1.21.1",
+  "authType": "offline",
+  "autoAuth": true,
+  "password": "BotPassword123",
+  "behaviors": {
+    "fightMobs": true,
+    "randomMove": true,
+    "autoEat": true
+  },
+  "autoStart": false
+}

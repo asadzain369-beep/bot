@@ -1,0 +1,24 @@
+{
+  "name": "minecraft-247-bot",
+  "version": "1.0.0",
+  "description": "A 24/7 headless Minecraft player bot with a premium web dashboard interface, deployable on Railway.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "minecraft",
+    "bot",
+    "mineflayer",
+    "railway",
+    "dashboard"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mineflayer": "^4.22.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "socket.io": "^4.7.5"
+  }
+}
